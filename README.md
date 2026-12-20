@@ -1,10 +1,10 @@
 # Future_AI_Architecture_Vision
 The articles imagines a "General World-Reasoning Architecture" for AI in the future
 
-[简体中文摘要](AI架构设想-摘要-zh-CN.md)
-[简体中文完整版本](AI架构设想-总-zh-CN.md)
-[English Abstract](A Vision for Future AI Architecture-Abstract-EN)
-[English](A Vision for Future AI Architecture-EN.md)
+[简体中文摘要](AI架构设想-摘要-zh-CN.md)|
+[简体中文完整版本](AI架构设想-总-zh-CN.md)|
+[English Abstract](<A Vision for Future AI Architecture-Abstract-EN.md>)|
+[English](<A Vision for Future AI Architecture-EN.md>)
 
 # General World-Reasoning Architecture (Summary Edition)
 
